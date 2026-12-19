@@ -1,0 +1,11 @@
+streamlit
+google-genai
+PyMuPDF
+python-docx
+pandas
+plotly
+python-dotenv
+gTTS
+Pillow
+reportlab
+Werkzeug
