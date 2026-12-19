@@ -2,7 +2,7 @@
 
 This guide explains every page of the app, step by step. You can follow it in order on your first visit.
 
-**Live link:** https://your-app-name.streamlit.app
+**Live link:** https://noteforge-agentic-generative-ai-jxmt6uamv96tjappqmeykr.streamlit.app/
 
 > **Before you start:** The app is hosted on a free service. The first visit may take about 30 seconds to wake up. Saved data may reset from time to time, so this is a demo, not a permanent system.
 
